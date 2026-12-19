@@ -9,7 +9,7 @@ COPY . .
 
 RUN CGO_ENABLED=0 GOOS=linux go build -ldflags="-s -w" -o awsd
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN adduser -D -u 1000 awsd
 
